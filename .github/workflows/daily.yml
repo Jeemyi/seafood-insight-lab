@@ -2,9 +2,8 @@ name: Daily SEAFOOD INSIGHT LAB
 
 on:
   workflow_dispatch:
-  schedule:
-    # 06:00 Asia/Seoul once per day (21:00 UTC previous day)
-    - cron: '0 21 * * *'
+  # Automatic collection paused 2026-12-03; manual runs remain available.
+  # To resume, restore schedule with cron: '0 21 * * *' (06:00 KST).
 
 permissions:
   contents: write
